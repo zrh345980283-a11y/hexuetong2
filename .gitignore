@@ -1,5 +1,8 @@
 node_modules/
+.netlify/
 *.log
-dist/
-build/
-/.cache/
+*.tmp
+*.DS_Store
+Thumbs.db
+coscli.exe
+ossutil64.exe
