@@ -1,8 +1,8 @@
 node_modules/
-*.log
+.netlify/
 dist/
-build/
-/.cache/
-
-# Local Netlify folder
-.netlify
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
